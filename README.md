@@ -22,7 +22,7 @@
 
 ## 😃 Sobre mí
 
-<img align="right" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" width="320" alt="Coding" />
+<img align="right" src="" width="320" alt="Coding" />
 
 - 🎓 Estudiante de **Ingeniería en Redes y Telecomunicaciones** (UAGRM) y **Sistemas Informáticos** (ENSEC).
 - 💻 Me especializo en **Frontend y diseño UI/UX**, y también desarrollo en **backend**.
