@@ -51,66 +51,70 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Delphi_Logo_12.svg" width="48" height="48" alt="Delphi" title="Delphi" />
 </p>
 
----
+<br>
 
-## 🚀 Proyectos destacados
+<!-------------------------->
+<div id="proyectos">
+  <h2>Algunos proyectos 👨🏻‍💻</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>👤 Reconocimiento facial y biometría</h3>
-      <p>Sistema de reconocimiento facial y biometría desarrollado en Python.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-      <br><br>
-      <a href="https://github.com/Puma736/MisProyectos"><img src="https://img.shields.io/badge/Ver%20código-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-    <td align="center" width="50%">
-      <h3>🏪 Plataformas comerciales</h3>
-      <p>Soluciones web para farmacias y salones de belleza.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <br><br>
-      <a href="https://github.com/Puma736/MisProyectos"><img src="https://img.shields.io/badge/Ver%20código-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🚁 Helicopter Challenge</h3>
-      <a href="https://github.com/Puma736/MisProyectos/tree/master/JuegoDelElicoptero">
-        <img src="https://github.com/user-attachments/assets/d7b73136-7eb9-4682-b746-accb53d213a9" width="300" alt="Helicopter Challenge" />
-      </a>
-      <p>Simulador de vuelo desarrollado en Delphi.</p>
-      <a href="https://github.com/Puma736/MisProyectos/tree/master/JuegoDelElicoptero"><img src="https://img.shields.io/badge/Ver%20código-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-    <td align="center" width="50%">
-      <h3>🪐 Space Orchard</h3>
-      <p>Juego de gestión de recursos espaciales.</p>
-      <br>
-      <a href="https://github.com/Puma736/MisProyectos"><img src="https://img.shields.io/badge/Ver%20código-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-</table>
+  <table align="left">
+    <tr border="none">
+      <td width="25%" align="center">
+        <!-- Imagen del proyecto -->
+        <p align="center">
+          <a href="https://github.com/Puma736/MisProyectos" target="_blank" title="Ver en GitHub">
+            <img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" alt="Proyecto 1" width="250" style="border-radius:10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);" />
+          </a>
+        </p>
+        <!-- Botón de GitHub debajo -->
+        <p align="center">
+          <a href="https://github.com/Puma736/MisProyectos" target="_blank" title="Ver en GitHub">
+            <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+          </a>
+        </p>
+        <p align="center">
+          <strong>Mis proyectos</strong>
+        </p>
+      </td>
+       <td width="25%" align="left">
+        <p align="left"  >
+          <a href="https://github.com/Puma736/OtroProyecto" target="_blank" title="Ver en GitHub">
+            <img src="https://github.com/user-attachments/assets/d7b73136-7eb9-4682-b746-accb53d213a9" 
+                 alt="Proyecto 2" width="350" 
+                 style="border-radius:10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);" />
+         </a>
+        </p>
+        <p align="center">
+          <a href="https://github.com/Puma736/MisProyectos/tree/master/JuegoDelElicoptero" target="_blank" title="Ver en GitHub">
+            <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+          </a>
+        </p>
+        <p align="center">
+          <strong>JuegoDelHelicoptero</strong></p>
+      </td>
+    </tr>
+  </table>
+</div>
 
----
+<br>
 
-## 📊 Estadísticas de GitHub
+<br><br>
+<br>
+<br><br><br>
+<br><br>
+<br><br>
+<br><br>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Puma736&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puma736&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=es" />
-</p>
+<h2>Lenguajes más usados GitHub :octocat::</h2>
+<pre>
+Python      - 60%
+Java        - 30%
+JavaScript  - 30%
+HTML        - 50%
+Css         - 40%
+Pascal      - 40%
+Delphy      - 50%
+C#          - 30% 
+</pre>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Puma736&theme=tokyonight&hide_border=true&locale=es" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Puma736&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
-</p>
+<!--- stats (end) -->
