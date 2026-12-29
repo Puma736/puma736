@@ -22,7 +22,7 @@
 
 ## 😃 Sobre mí
 
-<img align="right" src="" width="320" alt="Coding" />
+<img align="right" />
 
 - 🎓 Estudiante de **Ingeniería en Redes y Telecomunicaciones** (UAGRM) y **Sistemas Informáticos** (ENSEC).
 - 💻 Me especializo en **Frontend y diseño UI/UX**, y también desarrollo en **backend**.
