@@ -10,9 +10,9 @@
 
 
 <p align="left">
-🎓 Estudiante de Ingeniería Informática | 💻 Especialista en Frontend y UI/UX | ⚙️ Desarrollador Backend
+🎓 Estudiante de Ingeniería Redes y telecomunicaciones | 💻 Especialista en Frontend y UI/UX | ⚙️ Desarrollador Backend
 <br><br>
-:bust_in_silhouette: Soy estudiante de la carrera de Ingeniería Informática.  
+:bust_in_silhouette: Soy estudiante de la carrera de Ingeniería Redes paralela con informatica
 <br><br>
 🚀 Tengo experiencia combinando desarrollo frontend con algoritmos de reconocimiento facial y manejo avanzado de LLMs a través de Prompt Engineering.
 <br><br>
